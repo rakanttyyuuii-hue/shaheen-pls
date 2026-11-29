@@ -1,0 +1,6 @@
+{
+  "name": "متجر بلس VIP — Plus Store",
+  "description": "منصة متجر بلس لتطبيقات البلس والألعاب المعدلة وتوقيع ملفات IPA وإدارة شهادات المطورين وأجهزة UDID لأجهزة الآيفون.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#00f2fe", "on-primary": "#00373a", "surface-container-lowest": "#0b0e14", "tertiary-fixed-dim": "#00e290", "outline-variant": "#3a494b", "on-error": "#690005", "on-primary-container": "#006a70", "background": "#10131a", "tertiary": "#e2ffe9", "error-container": "#93000a", "surface-container": "#1d2026", "on-secondary-fixed-variant": "#6700b5", "surface-container-highest": "#32353c", "inverse-primary": "#00696f", "on-tertiary-container": "#006e44", "inverse-surface": "#e0e2eb", "on-primary-fixed-variant": "#004f53", "tertiary-fixed": "#52ffac", "secondary": "#dcb8ff", "on-surface": "#e0e2eb", "on-primary-fixed": "#002022", "on-background": "#e0e2eb", "on-tertiary-fixed": "#002111", "on-secondary": "#480081", "on-surface-variant": "#b9cacb", "surface-bright": "#363940", "secondary-fixed": "#efdbff", "surface-container-low": "#191c22", "secondary-fixed-dim": "#dcb8ff", "surface-container-high": "#272a31", "inverse-on-surface": "#2d3037", "primary": "#e0fdff", "outline": "#849495", "secondary-container": "#7701d0", "on-error-container": "#ffdad6", "surface-dim": "#10131a", "on-secondary-fixed": "#2c0051", "tertiary-container": "#00faa0", "primary-fixed": "#6ff6ff", "surface-tint": "#00dce6", "on-tertiary": "#003920", "on-tertiary-fixed-variant": "#005231", "surface-variant": "#32353c", "on-secondary-container": "#dcb7ff", "primary-fixed-dim": "#00dce6", "surface": "#10131a", "error": "#ffb4ab" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "margin": "1.5rem", "margin-mobile": "1rem", "space-xl": "2.25rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "gutter-mobile": "0.75rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["JetBrains Mono", "Tajawal"], "headline-sm": ["Plus Jakarta Sans", "Tajawal"], "body-lg": ["Plus Jakarta Sans", "Tajawal"], "headline-lg": ["Plus Jakarta Sans", "Tajawal"], "label-md": ["JetBrains Mono", "Tajawal"], "headline-xl": ["Plus Jakarta Sans", "Tajawal"], "label-sm": ["JetBrains Mono", "Tajawal"], "headline-xl-mobile": ["Plus Jakarta Sans", "Tajawal"], "body-sm": ["Plus Jakarta Sans", "Tajawal"], "body-md": ["Plus Jakarta Sans", "Tajawal"], "headline-md": ["Plus Jakarta Sans", "Tajawal"] }, fontSize: { "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-md": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#10131a;color:#e0e2eb;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_16px_rgba(0,0,0,0.4)] pt-safe"><div class="h-20 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Plus Store Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDxovgShoOYnnsYDCxNy0bioBT8rsEHx1AolJVh8DZ-16N3WF1HOpbzW0ms0_m-9J9byzT3Hpf4_2d6CaNta2-72DJt2BjOsyIURZjVZrqtl7LCKyFaoEMSDDplzm8dpNGuGWHnrTyl1gug0gLbck052DRXawruBouNKXTB6y6RXDQrSKAafVNPPs1aJr7gBxNBM3SjZHbpe1zGa28rCVxicxEJfz9PthoyXX1xcLk"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold text-primary truncate">متجر بلس</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container/40 text-secondary font-label-sm text-label-sm">VIP</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Subscription Packages</span></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container/15 text-tertiary-fixed shadow-[0_0_12px_rgba(0,255,163,0.25)]"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-pulse"></span><span class="font-label-sm text-label-sm font-semibold">شهادة نشطة</span></div><button aria-label="التنبيهات" class="relative w-11 h-11 flex items-center justify-center rounded-full bg-surface-container-high/60 text-on-surface hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmm1ckeQif2SX7FdeAoiI_zPY9dZGbOGXjNWgP6Z3gTpDhqElms6YLvUIq-_Rn8_8t_Jo6Z5OB-kWvjLRNIzV9oRpE0ViVT4F5XjCSN8BvtknwRp46Z7JxItvVc97dxkOCcwFQNazFTKeWJcvd8OSWZ5olaz7b51lNWLBXvRwTghSi6YnJqm-_M5K3gwZjlVfBRXZxZ5pk2JyUHXcX9w3otIVoJfesmIx3qNIQvvc"/><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-tertiary-fixed border border-surface"></span></div></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile pb-space-xl gap-space-lg select-none">
+<!-- Ambient Background Accents -->
+<div class="relative w-full overflow-hidden rounded-xl bg-surface-container-low p-space-md shadow-xl">
+<div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-primary-container/10 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -left-10 w-44 h-44 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm z-10">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container/15 text-tertiary-fixed shadow-[0_0_16px_rgba(0,250,160,0.3)]">
+<span class="material-symbols-outlined text-[16px] animate-spin" style="animation-duration: 3s;">verified_user</span>
+<span class="font-label-sm text-label-sm font-bold tracking-wide">ضمان التعويض التلقائي الذهبي</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold bg-secondary-container/30 px-2 py-0.5 rounded-full">سنة كاملة</span>
+</div>
+<div class="flex flex-col gap-1 mt-1">
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile font-extrabold text-primary leading-tight">
+          باقات اشتراك متجر بلس
+        </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          استمتع بحرية الآيفون المطلقة بدون كمبيوتر مع تفعيل فوري وشهادات مطورين مؤسسية موثقة.
+        </p>
+</div>
+<!-- Quick Activation Ticker Pill -->
+<div class="flex items-center gap-space-sm bg-surface-container-high/80 backdrop-blur-md p-space-sm rounded-xl mt-space-xs shadow-inner">
+<div class="w-8 h-8 rounded-full bg-primary-container/20 flex items-center justify-center flex-shrink-0 text-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-primary font-bold">ربط UDID تلقائي في أقل من دقيقة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">سحب المعرف الذكي وتجهيز البروفايل آلياً بنقرة واحدة</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Subscription Billing Cycle Switcher -->
+<div class="flex items-center justify-between bg-surface-container p-1 rounded-full shadow-md">
+<button class="flex-1 py-2 rounded-full font-label-lg text-label-lg transition-all text-center bg-primary-container text-on-primary font-bold shadow-[0_2px_12px_rgba(0,242,254,0.35)]" id="toggle-annual">
+      اشتراك سنوي (وفر 40%)
+    </button>
+<button class="flex-1 py-2 rounded-full font-label-lg text-label-lg transition-all text-center text-on-surface-variant hover:text-on-surface" id="toggle-instant">
+      تجديد كود قسيمة
+    </button>
+</div>
+<!-- Pricing Cards Stack -->
+<div class="flex flex-col gap-space-md">
+<!-- Card 1: Standard Package -->
+<div class="relative flex flex-col p-space-md rounded-xl bg-surface-container-low backdrop-blur-md shadow-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">باقة بلس الأساسية</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Standard</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">للمستخدم الخفيف لتطبيقات التواصل فقط</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-xl-mobile text-headline-xl-mobile font-black text-primary">69</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ر.س / سنة</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant line-through opacity-60">120 ر.س</span>
+</div>
+</div>
+<div class="h-px w-full bg-surface-container-highest my-space-sm"></div>
+<ul class="flex flex-col gap-2.5">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">check_circle</span>
+<span>وصول لكافة تطبيقات السوشيال ميديا بلس الأساسية</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">check_circle</span>
+<span>تكرار تطبيقين (2 نسخة) إضافية</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">check_circle</span>
+<span>تحديثات وتوافق تلقائي مع إصدارات iOS الجديدة</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-outline text-[18px]">shield</span>
+<span>ضمان الشهادة لمدة 3 أشهر</span>
+</li>
+</ul>
+<button class="w-full mt-space-md py-3 rounded-full bg-surface-container-high text-on-surface font-label-lg text-label-lg font-bold hover:bg-surface-bright active:scale-95 transition-all flex items-center justify-center gap-2">
+<span>اختيار الأساسية</span>
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</button>
+</div>
+<!-- Card 2: VIP Gold (Best Value - Featured) -->
+<div class="relative flex flex-col p-space-md rounded-xl bg-surface-container-high shadow-[0_4px_30px_rgba(0,242,254,0.25)] ring-2 ring-primary-container transform active:scale-[0.99] transition-all">
+<!-- Glow Floaters -->
+<div class="absolute -top-3 left-6 px-3 py-1 rounded-full bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-label-sm text-label-sm font-extrabold shadow-[0_0_15px_rgba(0,242,254,0.6)] flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">star</span>
+<span>الأكثر طلباً • VIP القيمة الذهبية</span>
+</div>
+<div class="flex items-start justify-between mt-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md font-extrabold text-primary">باقة بلس VIP الذهبية</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-secondary font-bold">الأقوى</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">شاملة كل التطبيقات، الألعاب، والتكرار المفتوح</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-xl text-headline-xl font-black text-primary-container">119</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ر.س / سنة</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-bold">توفير 55% اليوم</span>
+</div>
+</div>
+<div class="h-px w-full bg-primary-container/20 my-space-sm"></div>
+<ul class="flex flex-col gap-2.5">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">verified</span>
+<span>جميع تطبيقات السوشيال ميديا بلس وجميع الألعاب المهكرة</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">repeat</span>
+<span>تكرار مفتوح لجميع التطبيقات (حتى 5 نسخ مخصصة لكل تطبيق)</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">folder_zip</span>
+<span>مكتبة تطبيقات الـ IPA المحذوفة والنادرة مجاناً</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-tertiary-fixed font-semibold">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">security</span>
+<span>ضمان تعويض كامل لمدة سنة كاملة ضد إغلاق الشهادة</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-secondary text-[18px]">support_agent</span>
+<span>دعم فني خاص VIP وتفعيل كود فوري في ثوانٍ</span>
+</li>
+</ul>
+<button class="w-full mt-space-md py-3.5 rounded-full bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-headline-sm text-headline-sm font-extrabold shadow-[0_4px_20px_rgba(0,242,254,0.4)] active:scale-95 transition-all flex items-center justify-center gap-2">
+<span>اشترك الآن وفعّل فوراً</span>
+<span class="material-symbols-outlined text-[20px]">flash_on</span>
+</button>
+</div>
+<!-- Card 3: Platinum Pro -->
+<div class="relative flex flex-col p-space-md rounded-xl bg-surface-container-low backdrop-blur-md shadow-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">بلاتينيوم Pro للمطورين</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-highest text-secondary-fixed">Platinum</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">للألعاب المتقدمة وتوقيع الـ IPA الذاتي</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-xl-mobile text-headline-xl-mobile font-black text-primary">179</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ر.س / سنة</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ترقية فائقة</span>
+</div>
+</div>
+<div class="h-px w-full bg-surface-container-highest my-space-sm"></div>
+<ul class="flex flex-col gap-2.5">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">done_all</span>
+<span>كافة مميزات باقة بلس VIP الذهبية بالكامل</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">terminal</span>
+<span>أدوات جلبريك وتوقيع ملفات IPA ذاتياً من الجوال دون كمبيوتر</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">speed</span>
+<span>سيرفرات تحميل CDN مخصصة فائقة السرعة بدون أي انتظار</span>
+</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">lock_reset</span>
+<span>شهادات مطورين خاصة غير قابلة للإلغاء من آبل</span>
+</li>
+</ul>
+<button class="w-full mt-space-md py-3 rounded-full bg-surface-container-high text-on-surface font-label-lg text-label-lg font-bold hover:bg-surface-bright active:scale-95 transition-all flex items-center justify-center gap-2">
+<span>اختيار بلاتينيوم Pro</span>
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</button>
+</div>
+</div>
+<!-- How It Works: Activation Flow (3 Steps) -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">rocket_launch</span>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">خطوات التفعيل السريع</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-bold bg-tertiary-container/10 px-2 py-0.5 rounded-full">
+        آلي 100%
+      </span>
+</div>
+<div class="flex flex-col gap-space-md relative">
+<!-- Vertical connecting line -->
+<div class="absolute top-4 bottom-4 right-[19px] w-0.5 bg-surface-container-highest z-0"></div>
+<!-- Step 1 -->
+<div class="flex items-start gap-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-lg text-label-lg font-bold flex-shrink-0 shadow-[0_0_12px_rgba(0,242,254,0.4)]">
+          1
+        </div>
+<div class="flex flex-col flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">اختر باقتك وادفع بأمان</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            دفع مشفر وسهل عبر بطاقات مدى، Apple Pay، STC Pay، وفيزا مع فاتورة فورية.
+          </p>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Apple Pay</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">مدى</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">STC Pay</span>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-lg text-label-lg font-bold flex-shrink-0 shadow-[0_0_12px_rgba(220,184,255,0.3)]">
+          2
+        </div>
+<div class="flex flex-col flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">سماح بتثبيت بروفايل الربط</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            سيطلب النظام تنزيل ملف تعريف موثوق لقراءة UDID الخاص بجهازك وتوثيق اشتراكك فوراً.
+          </p>
+<div class="mt-2 p-2.5 rounded-lg bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface">إعدادات الآيفون ← تم تنزيل ملف التعريف ← تثبيت</span>
+</div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-lg text-label-lg font-bold flex-shrink-0 shadow-[0_0_12px_rgba(0,250,160,0.4)]">
+          3
+        </div>
+<div class="flex flex-col flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">انطلق وحمّل تطبيقاتك!</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            يتم توقيع المتجر وتثبيته مباشرة على الشاشة الرئيسية لتتمتع بجميع الإضافات والألعاب المعدلة.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Security & Guarantee Badges Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low gap-space-sm shadow-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">verified</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">ضمانات متجر بلس المعتمدة</h3>
+</div>
+<div class="grid grid-cols-2 gap-space-sm mt-1">
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container gap-1">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+<span class="font-label-md text-label-md font-bold">تعويض آلي</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تجديد فوري ومجاني لأي شهادة تتعطل خلال فترة الضمان.</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container gap-1">
+<div class="flex items-center gap-1.5 text-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px]">no_encryption</span>
+<span class="font-label-md text-label-md font-bold">بدون جلبريك</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">جميع التطبيقات آمنة ولا تؤثر على ضمان آبل الرسمي لجهازك.</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container gap-1">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">headset_mic</span>
+<span class="font-label-md text-label-md font-bold">دعم مدار الساعة</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">فريق متخصص لمساعدتك في حل أي مشكلة عبر الواتساب والتليجرام.</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container gap-1">
+<div class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[18px]">currency_exchange</span>
+<span class="font-label-md text-label-md font-bold">استرجاع مضمون</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ضمان استرجاع المبلغ كاملاً في حال تعذر التفعيل لأي سبب.</span>
+</div>
+</div>
+</div>
+<!-- Device Verification Quick Check Card -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container gap-space-sm shadow-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">phone_iphone</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">هل تحتاج فحص توافق جهازك أولاً؟</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">يدعم كافة أجهزة iPhone و iPad من iOS 14 حتى iOS 18</span>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex-shrink-0 hover:bg-surface-bright transition-all">
+      فحص
+    </button>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for subscription toggle
+  const btnAnnual = document.getElementById('toggle-annual');
+  const btnInstant = document.getElementById('toggle-instant');
+
+  if (btnAnnual && btnInstant) {
+    btnAnnual.addEventListener('click', () => {
+      btnAnnual.className = 'flex-1 py-2 rounded-full font-label-lg text-label-lg transition-all text-center bg-primary-container text-on-primary font-bold shadow-[0_2px_12px_rgba(0,242,254,0.35)]';
+      btnInstant.className = 'flex-1 py-2 rounded-full font-label-lg text-label-lg transition-all text-center text-on-surface-variant hover:text-on-surface';
+    });
+
+    btnInstant.addEventListener('click', () => {
+      btnInstant.className = 'flex-1 py-2 rounded-full font-label-lg text-label-lg transition-all text-center bg-primary-container text-on-primary font-bold shadow-[0_2px_12px_rgba(0,242,254,0.35)]';
+      btnAnnual.className = 'flex-1 py-2 rounded-full font-label-lg text-label-lg transition-all text-center text-on-surface-variant hover:text-on-surface';
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.5)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="store-catalog" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm">الرئيسية</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="apps-library" href="#"><span class="material-symbols-outlined text-[22px]">apps</span><span class="font-label-sm text-label-sm">التطبيقات</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 transition-colors text-primary-container font-semibold" data-path="subscription-packages" href="#"><span class="material-symbols-outlined text-[22px]">workspace_premium</span><span class="font-label-sm text-label-sm">الباقات</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-account-activation" href="#"><span class="material-symbols-outlined text-[22px]">fingerprint</span><span class="font-label-sm text-label-sm">حسابي</span></a></div></nav></body></html>

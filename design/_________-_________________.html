@@ -1,0 +1,527 @@
+<!DOCTYPE html><html class="dark" dir="rtl" lang="ar"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#00f2fe", "on-primary": "#00373a", "surface-container-lowest": "#0b0e14", "tertiary-fixed-dim": "#00e290", "outline-variant": "#3a494b", "on-error": "#690005", "on-primary-container": "#006a70", "background": "#10131a", "tertiary": "#e2ffe9", "error-container": "#93000a", "surface-container": "#1d2026", "on-secondary-fixed-variant": "#6700b5", "surface-container-highest": "#32353c", "inverse-primary": "#00696f", "on-tertiary-container": "#006e44", "inverse-surface": "#e0e2eb", "on-primary-fixed-variant": "#004f53", "tertiary-fixed": "#52ffac", "secondary": "#dcb8ff", "on-surface": "#e0e2eb", "on-primary-fixed": "#002022", "on-background": "#e0e2eb", "on-tertiary-fixed": "#002111", "on-secondary": "#480081", "on-surface-variant": "#b9cacb", "surface-bright": "#363940", "secondary-fixed": "#efdbff", "surface-container-low": "#191c22", "secondary-fixed-dim": "#dcb8ff", "surface-container-high": "#272a31", "inverse-on-surface": "#2d3037", "primary": "#e0fdff", "outline": "#849495", "secondary-container": "#7701d0", "on-error-container": "#ffdad6", "surface-dim": "#10131a", "on-secondary-fixed": "#2c0051", "tertiary-container": "#00faa0", "primary-fixed": "#6ff6ff", "surface-tint": "#00dce6", "on-tertiary": "#003920", "on-tertiary-fixed-variant": "#005231", "surface-variant": "#32353c", "on-secondary-container": "#dcb7ff", "primary-fixed-dim": "#00dce6", "surface": "#10131a", "error": "#ffb4ab" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "margin": "1.5rem", "margin-mobile": "1rem", "space-xl": "2.25rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "gutter-mobile": "0.75rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["JetBrains Mono", "Tajawal"], "headline-sm": ["Plus Jakarta Sans", "Tajawal"], "body-lg": ["Plus Jakarta Sans", "Tajawal"], "headline-lg": ["Plus Jakarta Sans", "Tajawal"], "label-md": ["JetBrains Mono", "Tajawal"], "headline-xl": ["Plus Jakarta Sans", "Tajawal"], "label-sm": ["JetBrains Mono", "Tajawal"], "headline-xl-mobile": ["Plus Jakarta Sans", "Tajawal"], "body-sm": ["Plus Jakarta Sans", "Tajawal"], "body-md": ["Plus Jakarta Sans", "Tajawal"], "headline-md": ["Plus Jakarta Sans", "Tajawal"] }, fontSize: { "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-md": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#10131a;color:#e0e2eb;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_16px_rgba(0,0,0,0.4)] pt-safe"><div class="h-20 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Plus Store Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDxovgShoOYnnsYDCxNy0bioBT8rsEHx1AolJVh8DZ-16N3WF1HOpbzW0ms0_m-9J9byzT3Hpf4_2d6CaNta2-72DJt2BjOsyIURZjVZrqtl7LCKyFaoEMSDDplzm8dpNGuGWHnrTyl1gug0gLbck052DRXawruBouNKXTB6y6RXDQrSKAafVNPPs1aJr7gBxNBM3SjZHbpe1zGa28rCVxicxEJfz9PthoyXX1xcLk"><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold text-primary truncate">متجر بلس</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container/40 text-secondary font-label-sm text-label-sm">VIP</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Store Catalog</span></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container/15 text-tertiary-fixed shadow-[0_0_12px_rgba(0,255,163,0.25)]"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-pulse"></span><span class="font-label-sm text-label-sm font-semibold">شهادة نشطة</span></div><button aria-label="التنبيهات" class="relative w-11 h-11 flex items-center justify-center rounded-full bg-surface-container-high/60 text-on-surface hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmm1ckeQif2SX7FdeAoiI_zPY9dZGbOGXjNWgP6Z3gTpDhqElms6YLvUIq-_Rn8_8t_Jo6Z5OB-kWvjLRNIzV9oRpE0ViVT4F5XjCSN8BvtknwRp46Z7JxItvVc97dxkOCcwFQNazFTKeWJcvd8OSWZ5olaz7b51lNWLBXvRwTghSi6YnJqm-_M5K3gwZjlVfBRXZxZ5pk2JyUHXcX9w3otIVoJfesmIx3qNIQvvc"><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-tertiary-fixed border border-surface"></span></div></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-10">
+<!-- Ambient Glow Elements -->
+<div class="fixed top-24 left-1/2 -translate-x-1/2 w-72 h-44 bg-primary-container/10 rounded-full blur-[90px] pointer-events-none -z-10"></div>
+<div class="fixed top-96 -right-20 w-60 h-60 bg-secondary-container/15 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+<!-- Hero VIP Promotional Card -->
+<div class="px-margin-mobile pt-space-sm">
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-l from-surface-container-high via-surface-container to-surface-container-high p-space-md shadow-xl">
+<!-- Cybernetic Accent Line -->
+<div class="absolute top-0 right-0 left-0 h-1 bg-gradient-to-r from-primary-container via-secondary to-tertiary-container"></div>
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="flex h-2 w-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">عرض خاص وحصري</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/30 text-secondary">
+<span class="material-symbols-outlined text-[14px]">star</span>
+<span class="font-label-sm text-label-sm font-semibold">VIP PASS</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5 mt-1">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface leading-tight">
+          اشتراك VIP بلس السنوي
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          تخطي حظر السناب والواتساب الرسمي، تكرار لا محدود للتطبيقات، مع حماية وشهادة مطورين آبل مضمونة ٣٦٥ يوماً.
+        </p>
+</div>
+<!-- Action & Perks row -->
+<div class="flex items-center justify-between mt-space-md pt-space-xs">
+<div class="flex items-center -space-x-2 space-x-reverse">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[15px]">verified_user</span>
+</div>
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-tertiary-fixed shadow-sm">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</div>
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[15px]">shield</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-3 font-semibold">+١٢ ميزة إضافية</span>
+</div>
+<button class="relative px-4 py-2 rounded-full bg-gradient-to-l from-primary-container to-surface-tint text-on-primary-container font-label-lg text-label-lg font-bold flex items-center gap-1.5 shadow-[0_0_16px_rgba(0,242,254,0.35)] active:scale-95 transition-transform" onclick="triggerToast('جاري توجيهك لصفحة الترقية...')">
+<span>ترقية الآن</span>
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Device Certificate Diagnostic Card -->
+<div class="px-margin-mobile mt-space-md">
+<div class="rounded-xl bg-surface-container/70 backdrop-blur-md p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">phone_iphone</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">iPhone 15 Pro Max</span>
+<span class="material-symbols-outlined text-primary-container text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">UDID: 00008130-0016551E2E40001C</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-container/15 text-tertiary-fixed shadow-[0_0_10px_rgba(0,255,163,0.2)]">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-semibold">نشطة ١٠٠٪</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low/60 p-space-sm rounded-lg">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">شهادة معتمدة من Apple Enterprise</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الحماية ضد الإلغاء نشطة بدون حظر</span>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-highest text-primary font-label-md text-label-md flex items-center gap-1 hover:bg-surface-bright active:scale-95 transition-all" id="cert-check-btn" onclick="checkCertificateStatus()">
+<span class="material-symbols-outlined text-[14px]">sync</span>
+<span>فحص الشهادة</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Search & Instant Quick Filters -->
+<div class="px-margin-mobile mt-space-md flex flex-col gap-space-sm">
+<!-- Search Bar -->
+<div class="relative flex items-center w-full">
+<div class="absolute right-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full bg-surface-container text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md pr-10 pl-10 py-3 rounded-full outline-none focus:bg-surface-container-high transition-all shadow-inner" id="appSearchInput" oninput="filterApps()" placeholder="ابحث عن سناب، ببجي، أدوات فك الحظر..." type="text">
+<button class="absolute left-3 flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="clearSearch()">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<!-- Filter Pills Carousel -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+<button class="filter-tab px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold whitespace-nowrap shadow-[0_0_12px_rgba(0,242,254,0.3)] transition-all" data-category="all" onclick="selectFilter(this)">
+        الكل
+      </button>
+<button class="filter-tab px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium whitespace-nowrap transition-all" data-category="plus" onclick="selectFilter(this)">
+        تطبيقات بلس
+      </button>
+<button class="filter-tab px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium whitespace-nowrap transition-all" data-category="games" onclick="selectFilter(this)">
+        ألعاب مهكرة
+      </button>
+<button class="filter-tab px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium whitespace-nowrap transition-all" data-category="design" onclick="selectFilter(this)">
+        تصميم ومونتاج
+      </button>
+<button class="filter-tab px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium whitespace-nowrap transition-all" data-category="tools" onclick="selectFilter(this)">
+        أدوات وسوشيال
+      </button>
+<div class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-highest text-tertiary-fixed font-label-md text-label-md whitespace-nowrap flex-shrink-0 shadow-sm"><span class="material-symbols-outlined text-[14px]">apps</span><span>+10,000 تطبيق متاح</span></div></div>
+</div>
+<!-- Section 1: Most Downloaded This Week (Horizontal Carousel) -->
+<div class="mt-space-lg flex flex-col gap-space-sm">
+<div class="px-margin-mobile flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">local_fire_department</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">الأكثر تحميلاً هذا الأسبوع</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5 cursor-pointer">
+        عرض الكل
+        <span class="material-symbols-outlined text-[14px]">arrow_back</span>
+</span>
+</div>
+<!-- Carousel List -->
+<div class="flex gap-space-md overflow-x-auto no-scrollbar px-margin-mobile py-2">
+<!-- Card 1: Snapchat Falcon Plus -->
+<div class="app-card flex-shrink-0 w-[270px] rounded-xl bg-surface-container-high/80 p-space-md flex flex-col justify-between shadow-lg relative overflow-hidden" data-name="سناب شات بلس Falcon">
+<div class="absolute -top-10 -left-10 w-24 h-24 bg-primary-container/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex items-center justify-center p-2 relative shadow-md">
+<img class="w-full h-full object-cover rounded-xl shadow-sm" alt="سناب شات فالكون بلس" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpIPCksgBryOHsCUp0SEUVg6JlBfyRLQbaHJlzNoFjWNwA9ujtJ96m0aBP_wVN0WV6ppGg3wJbuM5DM7zhi_baLn5gEVbA9tMj7N_dUl86QOb_XMnuit-eCSVqEpC4nf9ayinQCfFHgs0mjMXjbxpbVJTMfSdMaQVS6FYSbPVMooMykr0wY63kTyU8YwMpYL7yIqUzJUVQRLd_mnHLRiyg_10BU67QFjvzEi2xwlQ">
+<span class="absolute -bottom-1 -right-1 px-1.5 py-0.2 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">PLUS</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-1 text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold">4.9</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">١٤٢ MB</span>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">سناب شات فالكون</h4>
+<span class="material-symbols-outlined text-primary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              إخفاء قراءة المحادثات، حفظ الستوري بجودة أصلية، تغيير الموقع الوهمي وفك حظر IP و IMEI.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-tertiary-fixed font-label-sm text-label-sm">فك حظر IP</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">يدعم التكرار</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-space-md pt-space-xs">
+<button class="flex-1 py-2 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 shadow-[0_0_14px_rgba(0,242,254,0.4)] active:scale-95 transition-all" onclick="installApp('Snapchat Falcon Plus')">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>تثبيت فوري</span>
+</button>
+<button class="p-2 rounded-full bg-surface-container text-primary hover:bg-surface-bright active:scale-90 transition-all" onclick="triggerToast('جاري تجهيز رابط IPA المباشر...')" title="تنزيل ملف IPA">
+<span class="material-symbols-outlined text-[18px]">folder_zip</span>
+</button>
+</div>
+</div>
+<!-- Card 2: WhatsApp Plus Watusi -->
+<div class="app-card flex-shrink-0 w-[270px] rounded-xl bg-surface-container-high/80 p-space-md flex flex-col justify-between shadow-lg relative overflow-hidden" data-name="واتساب الذهبي بلس Watusi">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex items-center justify-center p-2 relative shadow-md">
+<img class="w-full h-full object-cover rounded-xl shadow-sm" alt="واتساب واتوسي بلس الذهبي" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLI425f_mRr6G8e8mrPQqrJuKJ6gsiH_rWoq7hKyYX2j8mMPP6bUfY8gBJhApxmTevY9Ovy2DsSeCJEbjCGQd1KesEIEfXy2mqMbZ1XQrzXJUw4hRJ5XLLw6R2B_jPVEP-0l-n6StdpgxvZIPa6f3dcUw6UEprRxBiZX-Bue3KN1XwLM_JsndRYrj7twAgQn2k4mmpeiF2kVeqvtZe5yD5ejxhvMOTOAzdiKE9fJM">
+<span class="absolute -bottom-1 -right-1 px-1.5 py-0.2 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">GOLD</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-1 text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold">4.8</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">١٠٥ MB</span>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">واتساب واتوسي بلس</h4>
+<span class="material-symbols-outlined text-primary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              استرجاع الرسائل المحذوفة فوراً، إخفاء متصل الآن وجاري الكتابة، وتفعيل أكثر من ٥ أرقام على نفس الجهاز.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-tertiary-fixed font-label-sm text-label-sm">بدون حظر</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">تكرار ٥ نسخ</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-space-md pt-space-xs">
+<button class="flex-1 py-2 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 shadow-[0_0_14px_rgba(0,242,254,0.4)] active:scale-95 transition-all" onclick="installApp('WhatsApp Watusi Plus')">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>تثبيت فوري</span>
+</button>
+<button class="p-2 rounded-full bg-surface-container text-primary hover:bg-surface-bright active:scale-90 transition-all" onclick="triggerToast('جاري تجهيز رابط IPA المباشر...')" title="تنزيل ملف IPA">
+<span class="material-symbols-outlined text-[18px]">folder_zip</span>
+</button>
+</div>
+</div>
+<!-- Card 3: YouTube Cercube Plus -->
+<div class="app-card flex-shrink-0 w-[270px] rounded-xl bg-surface-container-high/80 p-space-md flex flex-col justify-between shadow-lg relative overflow-hidden" data-name="يوتيوب بريميوم Cercube">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex items-center justify-center p-2 relative shadow-md">
+<img class="w-full h-full object-contain rounded-lg" data-alt="Futuristic red and cyber violet metallic play button icon glowing against deep carbon fiber texture for YouTube Cercube app" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFC3SF9FVY3y03r9eeUNIe5jHPQ2c6LBdMxjP5O8idIlYU0_yvvdqxv8OYPs6lC0a4W3GhJgOadPOH4xNIfPuhwA4IfA-sMtr33hQBeTDEdxSkHp4oeyArKGVLN2xPdh6GQlcTUR346IVBISQn6olC3zrIbCAhjdB3rG-M1JB7cD30gpe6ufIJ6nnt8MXSBoqa-bADNJERO7jrbVnX_lPbqVhZkSgSoTG-SI6KXgw">
+<span class="absolute -bottom-1 -right-1 px-1.5 py-0.2 rounded-full bg-secondary-container text-secondary font-label-sm text-label-sm font-bold">PRO</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-1 text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold">4.9</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">٨٨ MB</span>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">يوتيوب سيركيوب بلس</h4>
+<span class="material-symbols-outlined text-primary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              حظر كامل لجميع الإعلانات، تشغيل الفيديو في الخلفية، وتنزيل المقاطع بدقة 4K وصوت عالي النقاء.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary-container font-label-sm text-label-sm">بدون إعلانات</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">تنزيل 4K</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-space-md pt-space-xs">
+<button class="flex-1 py-2 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 shadow-[0_0_14px_rgba(0,242,254,0.4)] active:scale-95 transition-all" onclick="installApp('YouTube Cercube Plus')">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>تثبيت فوري</span>
+</button>
+<button class="p-2 rounded-full bg-surface-container text-primary hover:bg-surface-bright active:scale-90 transition-all" onclick="triggerToast('جاري تجهيز رابط IPA المباشر...')" title="تنزيل ملف IPA">
+<span class="material-symbols-outlined text-[18px]">folder_zip</span>
+</button>
+</div>
+</div>
+<!-- Card 4: TikTok LRD Plus -->
+<div class="app-card flex-shrink-0 w-[270px] rounded-xl bg-surface-container-high/80 p-space-md flex flex-col justify-between shadow-lg relative overflow-hidden" data-name="تيك توك بلس LRD">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex items-center justify-center p-2 relative shadow-md">
+<img class="w-full h-full object-contain rounded-lg" data-alt="Holographic neon musical note note and pulse icon cyber wave theme for modified TikTok application mobile icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBliV4dC4GMCryisBS_yUmD01DIv_fqFs2qfGW1d3b8RNKFHeCHObjDz2NDuJY7qgbq-gRpNvSLe88TY82Q-Jugsz5odD-5LsMfeKY-xqx1s9gwhYmZ8GHA31IVTGf1zSwzzF40kB1oZkYeMo-QNwBkmpIJjgere0m_2VB1Ffcl0nub4QHqSiQruPstHBgXklGB_TiGANN0SJXqCJmudndWfty8YtiA4DAgmnSuBU0">
+<span class="absolute -bottom-1 -right-1 px-1.5 py-0.2 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold">LRD</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-1 text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold">4.7</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">١١٨ MB</span>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">تيك توك LRD بلس</h4>
+<span class="material-symbols-outlined text-primary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              حفظ أي فيديو بدون علامة مائية، زيادة المشاهدات، تغيير الدولة لمشاهدة محتوى حصري وتخطي قيود البث.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-tertiary-fixed font-label-sm text-label-sm">بدون لوقو</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">تغيير الدولة</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-space-md pt-space-xs">
+<button class="flex-1 py-2 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 shadow-[0_0_14px_rgba(0,242,254,0.4)] active:scale-95 transition-all" onclick="installApp('TikTok LRD Plus')">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>تثبيت فوري</span>
+</button>
+<button class="p-2 rounded-full bg-surface-container text-primary hover:bg-surface-bright active:scale-90 transition-all" onclick="triggerToast('جاري تجهيز رابط IPA المباشر...')" title="تنزيل ملف IPA">
+<span class="material-symbols-outlined text-[18px]">folder_zip</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Modified Games with Super Powers (Vertical List Grid) -->
+<div class="mt-space-lg px-margin-mobile flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">sports_esports</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">ألعاب معدلة بميزات خارقة</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">تحديثات يومية</span>
+</div>
+<!-- Games Vertical Stack -->
+<div class="flex flex-col gap-space-sm">
+<!-- Game 1: PUBG Mobile ESP -->
+<div class="app-card rounded-xl bg-surface-container-high/70 p-space-md flex items-center justify-between gap-space-sm shadow-md hover:bg-surface-container-high transition-all" data-name="ببجي موبايل مهكرة PUBG ESP">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex-shrink-0 overflow-hidden relative shadow">
+<img class="w-full h-full object-cover" data-alt="Tactical military helmet and glowing neon cyan ESP radar crosshair icon for modified PUBG mobile game" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh3q4v382Vn9FnqnG1ccOUT_gHoBbP8ISnjHsx0Jz0FL9SQxxC9OJKursG8sGQ8kcntq2lDiTRVopGMgBSrFAHqkLVLCruW1jceU0gR-_b4kms49y2cOMEjkhxCGh8DwdMXRdACSYFnCZWqE1wYRtQ0p1J_6qFQy28UPJNPr08jvp8M1yNyJTjYLIvgvY7hLt0i-N1yee1JNrPimS_NW4L6yKu6OldcIXQAxpEz18">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">ببجي مهكرة (ESP)</h4>
+<span class="px-1.5 py-0.2 rounded bg-error/20 text-error font-label-sm text-label-sm font-bold">VIP HACK</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+              كاشف أماكن اللاعبين، ثبات سلاح ١٠٠٪، رادار سيارات وحماية فائقة ضد الباند.
+            </p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-semibold">v3.1.0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• ٢.١ GB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• ١٢٠K تحميل</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1.5 flex-shrink-0">
+<button class="px-3.5 py-1.5 rounded-full bg-gradient-to-l from-primary-container to-surface-tint text-on-primary-container font-label-md text-label-md font-bold shadow-[0_0_10px_rgba(0,242,254,0.3)] active:scale-95 transition-all" onclick="installApp('PUBG Mobile ESP')">
+            تثبيت
+          </button>
+<button class="text-on-surface-variant hover:text-primary flex items-center gap-0.5 font-label-sm text-label-sm" onclick="triggerToast('رابط IPA مباشر: PUBG_ESP_v3.1.ipa')">
+<span class="material-symbols-outlined text-[12px]">download</span>
+<span>ملف IPA</span>
+</button>
+</div>
+</div>
+<!-- Game 2: GTA San Andreas Remastered -->
+<div class="app-card rounded-xl bg-surface-container-high/70 p-space-md flex items-center justify-between gap-space-sm shadow-md hover:bg-surface-container-high transition-all" data-name="GTA San Andreas قراند مجانا">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex-shrink-0 overflow-hidden relative shadow">
+<img class="w-full h-full object-cover" data-alt="Grand Theft Auto San Andreas vintage west coast gang style typography badge against golden sunset neon city for mobile game icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtbaMIxlHF8LKP-rAwAfxEtjFez28jKJM_bjkmWpZ5sas07Aier_QFPh5183NRr5Kt2pd-hHKzVXyqmXMJUYLihbXq7QAnjdybc5pcQM81MlDeB944tjQjO66fqC_wkDQlXiuOt_FVwiTjkOIWPS5jFWEi_EQVLXsmCPFGbMa9CY7hgAoz3YBIVITQl7CMVhLteWvFbKalXVCvCdcE-vP3-ZzfhUra1KpKfXG1nUs">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">GTA San Andreas Definitive</h4>
+<span class="px-1.5 py-0.2 rounded bg-tertiary-container/20 text-tertiary-fixed font-label-sm text-label-sm font-bold">كاملة</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+              النسخة الأصلية الكاملة مجاناً، فتح جميع المراحل، أموال لا تنتهي وقائمة غش مدمجة.
+            </p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-semibold">v2.10</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• ٢.٨ GB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• ٨٥K تحميل</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1.5 flex-shrink-0">
+<button class="px-3.5 py-1.5 rounded-full bg-gradient-to-l from-primary-container to-surface-tint text-on-primary-container font-label-md text-label-md font-bold shadow-[0_0_10px_rgba(0,242,254,0.3)] active:scale-95 transition-all" onclick="installApp('GTA San Andreas')">
+            تثبيت
+          </button>
+<button class="text-on-surface-variant hover:text-primary flex items-center gap-0.5 font-label-sm text-label-sm" onclick="triggerToast('رابط IPA مباشر: GTA_SA_Remastered.ipa')">
+<span class="material-symbols-outlined text-[12px]">download</span>
+<span>ملف IPA</span>
+</button>
+</div>
+</div>
+<!-- Game 3: COD Mobile Plus -->
+<div class="app-card rounded-xl bg-surface-container-high/70 p-space-md flex items-center justify-between gap-space-sm shadow-md hover:bg-surface-container-high transition-all" data-name="كود موبايل بلس Call of Duty">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex-shrink-0 overflow-hidden relative shadow">
+<img class="w-full h-full object-cover" data-alt="Tactical skull with modern cyber visor and military badges COD mobile esports icon on dark backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVYMKsuNB7OtvkbqP3pwr2M2fwbYrKJIISKwIrFQx1l6ECqD8R53Zu2A8tb4ZV-Zj3j1s81mcRbq5Mvw1HhR6Knsgm7a4QNxQkv7wT1dvezHnqi9DWeZ3n-Bapl7OzDJdl2xCYKBz6h68wTX75XFmM7l5rZ6KcZiJp_DuQe2LxvfoDJBNiIXh5MLAY3skuyxJnl9Y7cMKsEtU13kl2UMBeVPJopB7eF_mOT0UQbQQ">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">كود موبايل بلس COD</h4>
+<span class="px-1.5 py-0.2 rounded bg-secondary-container/30 text-secondary font-label-sm text-label-sm font-bold">MOD</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+              مساعد تصويب آلي (Aimbot)، رؤية خلف الجدران، تسريع الحركة وتخطي الرقابة.
+            </p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-semibold">v1.0.42</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• ١.٩ GB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• ٥٤K تحميل</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1.5 flex-shrink-0">
+<button class="px-3.5 py-1.5 rounded-full bg-gradient-to-l from-primary-container to-surface-tint text-on-primary-container font-label-md text-label-md font-bold shadow-[0_0_10px_rgba(0,242,254,0.3)] active:scale-95 transition-all" onclick="installApp('COD Mobile Plus')">
+            تثبيت
+          </button>
+<button class="text-on-surface-variant hover:text-primary flex items-center gap-0.5 font-label-sm text-label-sm" onclick="triggerToast('رابط IPA مباشر: COD_Plus_v1.0.ipa')">
+<span class="material-symbols-outlined text-[12px]">download</span>
+<span>ملف IPA</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Developer Notifications & Live Updates -->
+<div class="mt-space-lg px-margin-mobile flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">campaign</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">تحديثات وإشعارات المطورين</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مباشر الآن</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- Notice 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container/60 flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-container/15 flex items-center justify-center text-tertiary-fixed flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">تم تجديد شهادات المطورين لجميع المشتركين</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">منذ ساعتين</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            تم بنجاح ربط شهادة مؤسسات جديدة معتمدة من آبل ضد التعطل، يمكنكم تثبيت التطبيقات بدون أي قيود أمنية.
+          </p>
+</div>
+</div>
+<!-- Notice 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container/60 flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">security_update_good</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">إضافة هاك ببجي التحديث 3.1 الجديد</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">أمس</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            تم تحديث سورس الحماية وتفادي الكشف التلقائي مع تفعيل ميزة الرؤية الحرارية وكاشف الدروب.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Modal / Toast Notification Host -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-surface-bright/95 text-on-surface font-body-sm text-body-sm shadow-2xl flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4" id="toastNotification">
+<span class="material-symbols-outlined text-primary-container text-[18px]">info</span>
+<span id="toastMessage">رسالة التنبيه</span>
+</div>
+</div>
+<script>
+  // Simple, lively interactivity
+  function triggerToast(message) {
+    const toast = document.getElementById('toastNotification');
+    const toastMsg = document.getElementById('toastMessage');
+    if (!toast || !toastMsg) return;
+
+    toastMsg.textContent = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+    toast.classList.add('opacity-100', 'translate-y-0');
+
+    setTimeout(() => {
+      toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      toast.classList.remove('opacity-100', 'translate-y-0');
+    }, 2800);
+  }
+
+  function installApp(appName) {
+    triggerToast('جاري بدء تثبيت ' + appName + ' عبر الملف التعريفي...');
+  }
+
+  function checkCertificateStatus() {
+    const btn = document.getElementById('cert-check-btn');
+    if (!btn) return;
+    const originalContent = btn.innerHTML;
+    btn.innerHTML = '<span class="material-symbols-outlined text-[14px] animate-spin">refresh</span><span>جاري الفحص...</span>';
+    btn.disabled = true;
+
+    setTimeout(() => {
+      btn.innerHTML = '<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">done_all</span><span class="text-tertiary-fixed">سليمة 100%</span>';
+      triggerToast('تم التحقق: الشهادة مطابقة لجهازك ولا يوجد حظر!');
+      setTimeout(() => {
+        btn.innerHTML = originalContent;
+        btn.disabled = false;
+      }, 3000);
+    }, 1200);
+  }
+
+  function selectFilter(elem) {
+    document.querySelectorAll('.filter-tab').forEach(tab => {
+      tab.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-[0_0_12px_rgba(0,242,254,0.3)]');
+      tab.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+    });
+
+    elem.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+    elem.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-[0_0_12px_rgba(0,242,254,0.3)]');
+    
+    const category = elem.getAttribute('data-category');
+    triggerToast('تم تصفية المحتوى: ' + elem.textContent.trim());
+  }
+
+  function filterApps() {
+    const query = document.getElementById('appSearchInput').value.toLowerCase().trim();
+    const appCards = document.querySelectorAll('.app-card');
+    
+    appCards.forEach(card => {
+      const name = card.getAttribute('data-name')?.toLowerCase() || '';
+      if (name.includes(query) || query === '') {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  function clearSearch() {
+    const input = document.getElementById('appSearchInput');
+    if (input) {
+      input.value = '';
+      filterApps();
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.5)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 transition-colors text-primary-container font-semibold" data-path="store-catalog" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm">الرئيسية</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="apps-library" href="#"><span class="material-symbols-outlined text-[22px]">apps</span><span class="font-label-sm text-label-sm">التطبيقات</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="subscription-packages" href="#"><span class="material-symbols-outlined text-[22px]">workspace_premium</span><span class="font-label-sm text-label-sm">الباقات</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[70px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-account-activation" href="#"><span class="material-symbols-outlined text-[22px]">fingerprint</span><span class="font-label-sm text-label-sm">حسابي</span></a></div></nav>
+
+</body></html>
